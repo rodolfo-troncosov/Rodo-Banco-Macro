@@ -1,0 +1,29 @@
+{
+  "variantName": "columns-banner",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Rounded banner box with an illustration beside title, text and CTA",
+    "description": "Single rounded banner box, illustration left, title/text/CTA right.",
+    "responsive": "Stacks (illustration on top) below 900px; side by side at >=900px."
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: illustration | heading (h3), paragraph, CTA link",
+    "notes": [
+      "Title is an h6 in source: author as h3."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Highlighted messages (Negocios y Profesionales, Seguridad).",
+  "reuseGuidance": "Use for a single boxed callout banner.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc9",
+    "rc12"
+  ],
+  "sectionStyles": [
+    "dark-blue",
+    "pale-blue"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "variantName": "cards-horizontal",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Two-up promotional cards with image left and text right",
+    "description": "2-up white rounded cards, image left, title/text/CTA right.",
+    "responsive": "1 column on mobile (image stacked on top below 480px, side-by-side from 480px), 2 columns at >=900px."
+  },
+  "contentPattern": {
+    "structure": "one row per card. Cell 1: image. Cell 2: heading, paragraph, CTA link",
+    "notes": [
+      "Image comes from inline background-image on div.banner-01; title h4, paragraph, CTA link.",
+      "Empty h5 before each h4/h6 title: drop it."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Paired segment/product promos (Selecta / Jubilados, Payway / QR).",
+  "reuseGuidance": "Use for 1-2 horizontal promo cards linking to detail pages.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc3",
+    "rc10"
+  ],
+  "sectionStyles": [
+    "light-blue",
+    "dark-blue"
+  ]
+}

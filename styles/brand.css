@@ -1,0 +1,61 @@
+/* Banco Macro brand tokens (extracted from https://www.macro.com.ar/home-page) */
+:root {
+  /* brand colors */
+  --macro-blue: #0039e3;
+  --macro-blue-bright: #203ae9;
+  --macro-blue-hover: #002bb0;
+  --macro-navy: #00237c;
+  --macro-ink: #131a45;
+  --macro-light-blue: #ebeefa;
+  --macro-pale-blue: #e9f3ff;
+  --macro-gold: #c9a96e;
+  --macro-gray-text: #292b2c;
+  --macro-white: #fff;
+
+  /* semantic colors */
+  --background-color: var(--macro-white);
+  --light-color: var(--macro-light-blue);
+  --dark-color: var(--macro-navy);
+  --text-color: var(--macro-gray-text);
+  --heading-color: var(--macro-blue-bright);
+  --link-color: var(--macro-blue);
+  --link-hover-color: var(--macro-blue-hover);
+
+  /* fonts */
+  --body-font-family: 'Titillium Web', titillium-fallback, sans-serif;
+  --heading-font-family: 'Titillium Web', titillium-fallback, sans-serif;
+
+  /* body sizes (mobile) */
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+
+  /* heading sizes (mobile) */
+  --heading-font-size-xxl: 36px;
+  --heading-font-size-xl: 32px;
+  --heading-font-size-l: 24px;
+  --heading-font-size-m: 20px;
+  --heading-font-size-s: 18px;
+  --heading-font-size-xs: 16px;
+
+  /* layout */
+  --content-max-width: 1080px;
+  --content-padding: 25px;
+  --section-padding: 48px;
+  --button-radius: 32px;
+
+  /* nav height (matches the rendered mobile header bar) */
+  --nav-height: 80px;
+}
+
+@media (width >= 900px) {
+  :root {
+    --heading-font-size-xxl: 40px;
+    --heading-font-size-xl: 36.8px;
+    --heading-font-size-l: 24px;
+    --heading-font-size-m: 20px;
+    --heading-font-size-s: 18px;
+    --heading-font-size-xs: 16px;
+    --nav-height: 133px;
+  }
+}

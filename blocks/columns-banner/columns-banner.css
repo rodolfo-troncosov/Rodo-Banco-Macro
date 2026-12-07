@@ -1,0 +1,131 @@
+/*
+ * columns-banner: rounded banner, illustration | title, text, CTA.
+ * Values from source .section-beneficios .row.banner-02.
+ * Default look = "Tu seguridad es nuestra prioridad" (pale-blue banner);
+ * inside a dark-blue section = "Tenemos la solución..." (white banner).
+ */
+
+/* mobile (base) */
+.columns-banner .columns-banner-row {
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 25px;
+  border-radius: 40px;
+  background-color: var(--macro-pale-blue);
+}
+
+.columns-banner .columns-banner-row + .columns-banner-row {
+  margin-top: 25px;
+}
+
+.columns-banner .columns-banner-row > div {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.columns-banner .columns-banner-img-col {
+  flex: 0 0 100%;
+  max-width: 100%;
+  height: 230px;
+  padding-right: 15px;
+  border-radius: 40px 40px 0 0;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.columns-banner .columns-banner-img-col picture {
+  display: block;
+}
+
+.columns-banner .columns-banner-img-col img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: auto;
+}
+
+.columns-banner .columns-banner-text-col {
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0 15px;
+  text-align: center;
+}
+
+main .columns-banner .columns-banner-row .columns-banner-text-col :is(h1, h2, h3, h4, h5, h6) {
+  margin: 35px 0 8px;
+  color: var(--macro-blue);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 26.4px;
+}
+
+.columns-banner .columns-banner-text-col p {
+  margin: 0 0 16px;
+  color: #003057;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+}
+
+.columns-banner .columns-banner-text-col p.button-wrapper {
+  margin: 0;
+}
+
+main .columns-banner a.button:any-link {
+  padding: 8px 16px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17.5px;
+}
+
+/* white banner on the navy band */
+.section.dark-blue .columns-banner .columns-banner-row {
+  background-color: var(--macro-white);
+}
+
+main .section.dark-blue .columns-banner .columns-banner-row .columns-banner-text-col :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 0;
+  color: var(--macro-blue-bright);
+  font-size: 20px;
+  line-height: 22px;
+}
+
+.section.dark-blue .columns-banner .columns-banner-text-col p {
+  color: #0c2038;
+}
+
+main .section.dark-blue .columns-banner a.button:any-link {
+  border-radius: 32px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+@media (width >= 900px) {
+  .columns-banner .columns-banner-row {
+    padding-bottom: 0;
+  }
+
+  .columns-banner .columns-banner-img-col {
+    flex-basis: 41.6667%;
+    max-width: 41.6667%;
+    border-radius: 40px 0 0 40px;
+  }
+
+  .columns-banner .columns-banner-img-col img {
+    width: 100%;
+  }
+
+  .columns-banner .columns-banner-text-col {
+    flex-basis: 50%;
+    max-width: 50%;
+    text-align: start;
+  }
+
+  main .columns-banner .columns-banner-row .columns-banner-text-col :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: 0;
+  }
+}

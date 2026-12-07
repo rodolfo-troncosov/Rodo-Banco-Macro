@@ -1,0 +1,27 @@
+{
+  "variantName": "cards-icon-links",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Row of small tiles with a line icon and a link label",
+    "description": "Row of small white tiles with line icon and centered link label; horizontally scrollable.",
+    "responsive": "Swipeable row. Mobile: 1.25 tiles visible with arrows. >750px: tiles share the row (max 210px), scroll with arrows only on overflow. Whole tile is clickable."
+  },
+  "contentPattern": {
+    "structure": "one row per tile. Cell 1: icon (SVG/image). Cell 2: label as link",
+    "notes": [
+      "Cell 1: SVG icon. Cell 2: label as link. Deduplicate owl clones (5 unique items: Hacete cliente, MacroChat, App Macro, Seguros, Inversiones)."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Quick links to products/services (Hacete cliente, MacroChat, App Macro, Seguros, Inversiones).",
+  "reuseGuidance": "Use for short icon + label navigation tiles.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc4"
+  ],
+  "sectionStyles": [
+    "light-blue"
+  ]
+}

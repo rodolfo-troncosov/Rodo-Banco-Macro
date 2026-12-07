@@ -1,0 +1,30 @@
+{
+  "variantName": "cards-image-cta",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Product action cards with text on top and an image with an overlaid CTA",
+    "description": "4-up white cards, text on top, image below with pill CTA overlaid on the image bottom.",
+    "responsive": "Desktop (>=900px): 4-up vertical cards, CTA overlaid on the image. Mobile: light look = stacked horizontal cards (image left, text + inline CTA right); navy look (.section.dark-blue) = stacked vertical cards with the CTA overlaid on the image."
+  },
+  "contentPattern": {
+    "structure": "one row per card. Cell 1: image. Cell 2: heading, short paragraph, CTA link (last link becomes the CTA overlaid on the image)",
+    "notes": [
+      "Title is inside h3>strong>h6 in source; use a single heading. Description is in an h6 in source: author as paragraph. CTA rendered overlaid on the bottom of the image.",
+      "Hidden hover/back-face content ('Ir a Empresas', extra cloudfront images) should be ignored; keep title (source h6), text, front image, 'Conocé más' link."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Quick product actions (Pedí tu tarjeta, Abrí tu cuenta) and business solution cards.",
+  "reuseGuidance": "Use for 2-4 parallel product entry points with an illustration/photo and a single CTA.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc2",
+    "rc8"
+  ],
+  "sectionStyles": [
+    "light-blue",
+    "dark-blue"
+  ]
+}

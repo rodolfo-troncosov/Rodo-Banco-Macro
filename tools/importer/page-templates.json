@@ -1,0 +1,239 @@
+{
+  "templates": [
+    {
+      "name": "home-page",
+      "urls": [
+        "https://www.macro.com.ar/home-page"
+      ],
+      "representativeUrl": "https://www.macro.com.ar/home-page",
+      "description": "Banco Macro homepage",
+      "blocks": [
+        {
+          "name": "carousel-hero",
+          "instances": [
+            ".mc-main-content > div.owl-carousel[id^=\"custom--slider-\"]"
+          ]
+        },
+        {
+          "name": "cards-image-cta",
+          "instances": [
+            "section.mod--card--container",
+            "section#mod-card-container .row.mx-auto.my-auto"
+          ]
+        },
+        {
+          "name": "cards-horizontal",
+          "instances": [
+            "section#set-banners > .container > .row"
+          ]
+        },
+        {
+          "name": "cards-icon-links",
+          "instances": [
+            ".cards-accesos .owl-carousel"
+          ]
+        },
+        {
+          "name": "carousel-cards",
+          "instances": [
+            ".bm-v2-estirado-container"
+          ]
+        },
+        {
+          "name": "columns-media",
+          "instances": [
+            ".contenedor > .container_module"
+          ]
+        },
+        {
+          "name": "columns-banner",
+          "instances": [
+            ".section-beneficios .row.banner-02"
+          ]
+        }
+      ],
+      "urlPattern": "/*",
+      "sections": [
+        {
+          "id": "rc1",
+          "name": "Hero carousel",
+          "selector": [
+            ".mc-main-content > div.owl-carousel[id^=\"custom--slider-\"]",
+            ".mc-main-content > :nth-child(1)"
+          ],
+          "style": null,
+          "blocks": [
+            "carousel-hero"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc2",
+          "name": "Quick product actions",
+          "selector": [
+            ".mc-main-content > section.mod--card--container",
+            ".mc-main-content > :nth-child(2)"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "cards-image-cta"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc3",
+          "name": "Selecta / Jubilados banners",
+          "selector": [
+            ".mc-main-content > :nth-child(3)"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "cards-horizontal"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc4",
+          "name": "Todo lo que Macro tiene para vos",
+          "selector": [
+            ".mc-main-content > section[id^=\"accesos-rapidos\"]",
+            ".mc-main-content > :nth-child(4)"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "cards-icon-links"
+          ],
+          "defaultContent": [
+            "section[id^=\"accesos-rapidos\"] > .container-fluid > h2"
+          ]
+        },
+        {
+          "id": "rc5",
+          "name": "Beneficios pensados para vos",
+          "selector": [
+            ".mc-main-content > div.theme-macro",
+            ".mc-main-content > :nth-child(5)"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "carousel-cards"
+          ],
+          "defaultContent": [
+            ".bm-v2-estirado-title"
+          ]
+        },
+        {
+          "id": "rc6",
+          "name": "Empresas heading",
+          "selector": [
+            ".mc-main-content > :nth-child(6)"
+          ],
+          "style": "dark-blue",
+          "blocks": [],
+          "defaultContent": [
+            ".mc-title-container-lateral"
+          ]
+        },
+        {
+          "id": "rc7",
+          "name": "Queremos acompa\u00f1ar a tu negocio",
+          "selector": [
+            ".mc-main-content > :nth-child(7)"
+          ],
+          "style": "dark-blue",
+          "blocks": [
+            "columns-media"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc8",
+          "name": "Empresas solution cards",
+          "selector": [
+            ".mc-main-content > :nth-child(8)"
+          ],
+          "style": "dark-blue",
+          "blocks": [
+            "cards-image-cta"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc9",
+          "name": "Negocios y Profesionales banner",
+          "selector": [
+            ".mc-main-content > :nth-child(9)"
+          ],
+          "style": "dark-blue",
+          "blocks": [
+            "columns-banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc10",
+          "name": "Payway / QR banners",
+          "selector": [
+            ".mc-main-content > :nth-child(10)"
+          ],
+          "style": "dark-blue",
+          "blocks": [
+            "cards-horizontal"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc11",
+          "name": "Seguridad heading",
+          "selector": [
+            ".mc-main-content > :nth-child(11)"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".mc-title-container-lateral"
+          ]
+        },
+        {
+          "id": "rc12",
+          "name": "Seguridad banner",
+          "selector": [
+            ".mc-main-content > :nth-child(12)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc13",
+          "name": "Arte y cultura heading",
+          "selector": [
+            ".mc-main-content > :nth-child(13)"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".mc-title-container-lateral"
+          ]
+        },
+        {
+          "id": "rc14",
+          "name": "Diorama exhibition",
+          "selector": [
+            ".mc-main-content > :nth-child(14)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-media"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "da"
+  }
+}

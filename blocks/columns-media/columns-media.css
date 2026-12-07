@@ -1,0 +1,133 @@
+/* columns-media: image beside heading / text / CTA (source: .contenedor > .container_module) */
+
+/* mobile first: columns stack, image on top */
+.columns-media .columns-media-row {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+/* source img_right stacks with column-reverse: image first on mobile */
+.columns-media .columns-media-row.columns-media-image-end {
+  flex-direction: column-reverse;
+}
+
+.columns-media .columns-media-row + .columns-media-row {
+  margin-top: 32px;
+}
+
+.columns-media .columns-media-row > div {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.columns-media .columns-media-img-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.columns-media .columns-media-img-col picture {
+  display: block;
+  width: 100%;
+}
+
+.columns-media .columns-media-img-col img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  vertical-align: middle;
+}
+
+/* text column: offsets reproduce the source's empty .title_module / .info_module spacers */
+.columns-media .columns-media-text-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px 0 16px;
+  color: #003057;
+  text-align: left;
+}
+
+/* text follows the image (source img_left) */
+.columns-media .columns-media-row:not(.columns-media-image-end) .columns-media-text-col {
+  padding-left: 25px;
+}
+
+/* white context (source DIORAMA module) */
+.columns-media .columns-media-text-col h3 {
+  margin: 0 0 8px;
+  color: var(--macro-blue);
+  font-size: var(--heading-font-size-l);
+  font-weight: 700;
+  line-height: 33.6px;
+}
+
+.columns-media .columns-media-text-col p {
+  margin: 0;
+  font-size: var(--body-font-size-m);
+  line-height: 22.4px;
+}
+
+/* navy band copy uses the body line-height */
+main .section.dark-blue .columns-media .columns-media-text-col p {
+  line-height: 24px;
+}
+
+/* source subtitle line under the title is brand blue */
+main .section:not(.dark-blue) .columns-media .columns-media-text-col p.columns-media-subtitle {
+  color: var(--macro-blue);
+}
+
+.columns-media .columns-media-text-col p.button-wrapper {
+  margin-top: 24px;
+  line-height: 24px;
+}
+
+/* navy band context (source "Queremos acompañar a tu negocio") */
+main .section.dark-blue .columns-media .columns-media-text-col {
+  padding-top: 30px;
+  color: var(--macro-white);
+}
+
+main .section.dark-blue .columns-media .columns-media-text-col h3 {
+  margin-bottom: 20px;
+  color: var(--macro-white);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 35.2px;
+}
+
+@media (width >= 900px) {
+  .columns-media .columns-media-row,
+  .columns-media .columns-media-row.columns-media-image-end {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    padding-top: 0;
+  }
+
+  .columns-media .columns-media-row > div {
+    flex: 0 0 50%;
+    align-self: stretch;
+  }
+
+  /* desktop: source module is 450px tall, image fills that height, centered in its half */
+  .columns-media .columns-media-row {
+    min-height: 450px;
+  }
+
+  .columns-media .columns-media-img-col img {
+    width: auto;
+    max-width: 100%;
+    height: 450px;
+    object-fit: contain;
+  }
+
+  main .section.dark-blue .columns-media .columns-media-text-col h3 {
+    margin-bottom: 45px;
+  }
+}

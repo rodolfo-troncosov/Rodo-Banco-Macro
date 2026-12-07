@@ -1,0 +1,25 @@
+{
+  "variantName": "carousel-hero",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Rotating full-width promotional hero banners",
+    "description": "Full-width photo slides, text overlaid left, arrows + dots, one slide visible.",
+    "responsive": "Desktop: image full-bleed with text overlaid left, prev/next arrows and dots, autoplay (paused on hover/focus/touch, off with reduced motion). Mobile (<900px): native swipe, image stacked above text, arrows hidden, dots kept."
+  },
+  "contentPattern": {
+    "structure": "one row per slide. Cell 1: desktop image (optional second picture = mobile image). Cell 2: heading, short paragraph, 1-2 CTA links",
+    "notes": [
+      "Cell 1: desktop image (mobile image as optional second picture). Cell 2: title (source h4), paragraph, 1-2 links. Skip .owl-item.cloned."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Top-of-page hero carousel with 2+ promotional slides.",
+  "reuseGuidance": "Use for full-width rotating banners. For several peeking cards per view use carousel-cards.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc1"
+  ],
+  "sectionStyles": []
+}

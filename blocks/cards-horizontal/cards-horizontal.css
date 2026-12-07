@@ -1,0 +1,161 @@
+/* cards-horizontal: source #set-banners .banner-01 (macro.com.ar home) */
+
+/* mobile first: stacked text-only pale-blue cards (source hides the image below md) */
+.cards-horizontal .cards-horizontal-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 45px;
+}
+
+.cards-horizontal .cards-horizontal-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 160px;
+  box-sizing: border-box;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 28px;
+  background-color: var(--macro-pale-blue);
+  text-align: center;
+}
+
+.cards-horizontal .cards-horizontal-card-image {
+  display: none;
+  line-height: 0;
+}
+
+.cards-horizontal .cards-horizontal-card-body {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  color: #002a54;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+main .cards-horizontal .cards-horizontal-card-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: 20px 0 16px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 22px;
+  color: #002a54;
+}
+
+main .cards-horizontal .cards-horizontal-card-body p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  color: #002a54;
+  overflow-wrap: break-word;
+}
+
+main .cards-horizontal .cards-horizontal-card-body p.button-wrapper {
+  margin: 0;
+}
+
+main .cards-horizontal a.button:any-link {
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.025px;
+}
+
+/* navy band instance (source h6 title + .cta-medium) */
+main .section.dark-blue .cards-horizontal .cards-horizontal-card-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: 12px 0 16px;
+  color: var(--macro-blue-bright);
+}
+
+main .section.dark-blue .cards-horizontal a.button:any-link {
+  font-size: 14px;
+}
+
+/* Selecta segment CTA (source .cta-selecta) */
+main .cards-horizontal .cards-horizontal-card:has(a[href*="/selecta"]) a.button:any-link {
+  border-color: #a88c51;
+  background-color: #a88c51;
+  color: #111;
+}
+
+main .cards-horizontal .cards-horizontal-card:has(a[href*="/selecta"]) a.button:any-link:hover,
+main .cards-horizontal .cards-horizontal-card:has(a[href*="/selecta"]) a.button:any-link:focus-visible {
+  border-color: #846742;
+  background-color: #846742;
+  color: #fefefe;
+}
+
+/* desktop: full-bleed image background, text in the right 7/12 */
+@media (width >= 900px) {
+  .cards-horizontal .cards-horizontal-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+
+  .cards-horizontal .cards-horizontal-card {
+    padding: 24px;
+    background-color: transparent;
+    text-align: start;
+  }
+
+  .cards-horizontal .cards-horizontal-card-image {
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+
+  .cards-horizontal .cards-horizontal-card-image picture,
+  .cards-horizontal .cards-horizontal-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .cards-horizontal .cards-horizontal-card-image img {
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .cards-horizontal .cards-horizontal-card-no-image {
+    background-color: var(--macro-white);
+  }
+
+  .cards-horizontal .cards-horizontal-card-body {
+    flex: 0 0 58.3333%;
+    width: auto;
+    max-width: 58.3333%;
+    margin-left: 41.6667%;
+    padding: 0 15px;
+    color: #0c2038;
+  }
+
+  .cards-horizontal .cards-horizontal-card-no-image .cards-horizontal-card-body {
+    flex-basis: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  main .cards-horizontal .cards-horizontal-card-body :is(h1, h2, h3, h4, h5, h6) {
+    color: var(--macro-blue);
+  }
+
+  main .cards-horizontal .cards-horizontal-card-body p {
+    color: #030303;
+  }
+
+  main .cards-horizontal .cards-horizontal-card:has(a[href*="/selecta"]) .cards-horizontal-card-body :is(h1, h2, h3, h4, h5, h6) {
+    color: #846742;
+  }
+
+  main .section.dark-blue .cards-horizontal .cards-horizontal-card-body p {
+    color: #0c2038;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "da",
+  "sites": {
+    "rodo-banco-macro": {
+      "previewOrg": "rodolfo-troncosov",
+      "previewSite": "rodo-banco-macro",
+      "contentHostUrl": "https://content.da.live/rodolfo-troncosov/rodo-banco-macro/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}

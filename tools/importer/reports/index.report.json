@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "url": "https://www.macro.com.ar/home-page",
+  "path": "index",
+  "timestamp": "2026-12-06T23:48:50.010Z",
+  "title": "Banco Macro",
+  "template": "home-page",
+  "blocks": [
+    "carousel-hero",
+    "cards-image-cta",
+    "cards-image-cta",
+    "cards-horizontal",
+    "cards-horizontal",
+    "cards-icon-links",
+    "carousel-cards",
+    "columns-media",
+    "columns-media",
+    "columns-banner",
+    "columns-banner"
+  ],
+  "importScript": "30331ce103c3"
+}

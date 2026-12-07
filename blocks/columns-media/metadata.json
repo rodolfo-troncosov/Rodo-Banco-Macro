@@ -1,0 +1,29 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Large image beside heading, text and CTA",
+    "description": "Two columns, large image beside heading/text/CTA, no box.",
+    "responsive": "Stacks in authoring order below 900px; side by side at >=900px."
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: image | heading, paragraphs, CTA link (either side may hold the image)",
+    "notes": [
+      "Source has an empty h3 before the real heading: drop it.",
+      "Title 'DIORAMA* de Gaspar Libedinsky' as heading; the rest as paragraphs. Empty h3 in source: drop."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Feature sections such as business onboarding or exhibitions.",
+  "reuseGuidance": "Use for a single image/text pair without a box; for a boxed rounded banner use columns-banner.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc7",
+    "rc14"
+  ],
+  "sectionStyles": [
+    "dark-blue"
+  ]
+}

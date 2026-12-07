@@ -1,0 +1,197 @@
+/* source: section#accesos-rapidos .cards-accesos .owl-carousel (macro.com.ar home) */
+.cards-icon-links {
+  position: relative;
+}
+
+/* swipeable row; mobile shows 1.25 tiles (owl items: 1.25, margin: 10) */
+.cards-icon-links .cards-icon-links-list {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0 0 40px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.cards-icon-links .cards-icon-links-list::-webkit-scrollbar {
+  display: none;
+}
+
+.cards-icon-links .cards-icon-links-card {
+  position: relative;
+  box-sizing: border-box;
+  flex: 0 0 calc(80% - 2px);
+  height: 144px;
+  margin: 0;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  background-color: var(--macro-white);
+  box-shadow: rgb(99 99 99 / 20%) 0 2px 8px 0;
+  color: var(--macro-blue-bright);
+  text-align: center;
+  scroll-snap-align: start;
+  transition: opacity 0.2s ease;
+}
+
+.cards-icon-links .cards-icon-links-card.is-partial {
+  opacity: 0.6;
+}
+
+.cards-icon-links .cards-icon-links-card:hover,
+.cards-icon-links .cards-icon-links-card:focus-within {
+  border: 1.5px solid var(--macro-blue-bright);
+  box-shadow: rgb(100 100 111 / 20%) 0 7px 29px 0;
+}
+
+.cards-icon-links .cards-icon-links-card-icon {
+  line-height: 0;
+}
+
+.cards-icon-links .cards-icon-links-card-icon picture {
+  display: contents;
+}
+
+.cards-icon-links .cards-icon-links-card-icon img,
+.cards-icon-links .cards-icon-links-card-icon svg,
+.cards-icon-links .cards-icon-links-card-icon .icon {
+  display: block;
+  width: 33%;
+  height: 46.86px;
+  margin: 15px auto;
+  object-fit: contain;
+}
+
+/* label: 25% of the tile height, centered (source p.mt-auto) */
+.cards-icon-links .cards-icon-links-card-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 25%;
+  max-width: 60%;
+  margin: 0 auto;
+  padding: 0 5px;
+}
+
+.cards-icon-links .cards-icon-links-card-body p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--macro-blue-bright);
+}
+
+.cards-icon-links .cards-icon-links-card-body a:any-link,
+main .cards-icon-links .cards-icon-links-card-body a.button:any-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font: inherit;
+  color: var(--macro-blue-bright);
+  text-decoration: none;
+  white-space: normal;
+}
+
+.cards-icon-links .cards-icon-links-card-body a:hover {
+  color: var(--macro-blue-bright);
+  text-decoration: none;
+}
+
+.cards-icon-links .cards-icon-links-card-body a:focus-visible {
+  outline: none;
+}
+
+.cards-icon-links .cards-icon-links-card:has(a:focus-visible) {
+  outline: 2px solid var(--macro-blue-bright);
+  outline-offset: 2px;
+}
+
+/* whole tile clickable: stretch the label link over the card */
+.cards-icon-links .cards-icon-links-card-linked a[href]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+/* prev / next arrows (source owl-nav: 24px wide on mobile, 145px tall) */
+.cards-icon-links .cards-icon-links-nav {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 145px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: rgb(12 32 56);
+  cursor: pointer;
+}
+
+.cards-icon-links .cards-icon-links-nav[hidden] {
+  display: none;
+}
+
+.cards-icon-links .cards-icon-links-nav svg {
+  display: block;
+  width: 15px;
+  height: 27px;
+  opacity: 0.5;
+}
+
+.cards-icon-links .cards-icon-links-nav-prev svg {
+  transform: scaleX(-1);
+}
+
+.cards-icon-links .cards-icon-links-nav:hover svg,
+.cards-icon-links .cards-icon-links-nav:focus-visible svg {
+  opacity: 1;
+}
+
+.cards-icon-links .cards-icon-links-nav-prev {
+  left: 0;
+}
+
+.cards-icon-links .cards-icon-links-nav-next {
+  right: 0;
+}
+
+@media (width > 750px) {
+  /* tiles share the row (source: 210px tiles, 10px apart); scroll only when they no longer fit */
+  .cards-icon-links .cards-icon-links-list {
+    justify-content: safe center;
+  }
+
+  .cards-icon-links .cards-icon-links-card {
+    flex: 1 1 0;
+    min-width: 160px;
+    max-width: 210px;
+  }
+
+  .cards-icon-links .cards-icon-links-card-body {
+    max-width: 80%;
+    padding: 0;
+  }
+
+  .cards-icon-links .cards-icon-links-nav {
+    width: 38px;
+  }
+}
+
+@media (width >= 1600px) {
+  .cards-icon-links .cards-icon-links-card-body {
+    max-width: 62%;
+  }
+}

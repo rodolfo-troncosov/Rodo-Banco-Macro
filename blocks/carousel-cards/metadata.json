@@ -1,0 +1,27 @@
+{
+  "variantName": "carousel-cards",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Horizontal slider of benefit cards with the next card peeking",
+    "description": "Full-bleed looping track of fixed 602x198 white cards (16px radius, #bdc9f0 border), active card centered with neighbours peeking; 240x182 photo left + title/text/CTA pill; dots only.",
+    "responsive": "Same 602px cards at every width (as on the source); active card centered in the viewport. Autoplay 5s (paused on hover/keyboard focus/hidden tab, off for reduced motion), infinite loop via aria-hidden clones, dots, arrow keys, touch/mouse swipe."
+  },
+  "contentPattern": {
+    "structure": "one row per slide. Cell 1: image. Cell 2: heading, short paragraph, CTA link",
+    "notes": [
+      "Image from inline background-image on .bm-v2-estirado-image. 5 unique slides (track repeats them 3x): Supermercados, Indumentaria, Combustible, Turismo, Alianzas con Instituciones."
+    ]
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Benefits/promotions sliders with 3+ items.",
+  "reuseGuidance": "Use for multi-item sliders; for a single visible full-width slide use carousel-hero.",
+  "sourceUrl": "https://www.macro.com.ar/home-page",
+  "usedInSections": [
+    "rc5"
+  ],
+  "sectionStyles": [
+    "light-blue"
+  ]
+}

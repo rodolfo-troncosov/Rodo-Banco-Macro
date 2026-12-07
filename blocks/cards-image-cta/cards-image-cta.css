@@ -1,0 +1,234 @@
+/* ==========================================================================
+   cards-image-cta
+   Base look (light-blue section, source .mod--card--container):
+   mobile = horizontal cards (image left, text + CTA right);
+   desktop = 4-up vertical cards with the CTA overlaid on the image.
+   Navy look (.section.dark-blue, source #mod-card-container flip-card front):
+   vertical cards at every width, dark CTA overlaid on the image.
+   ========================================================================== */
+
+.cards-image-cta ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin: 0;
+  padding: 0 0 20px;
+  list-style: none;
+}
+
+.cards-image-cta .cards-image-cta-card {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.cards-image-cta .cards-image-cta-card-image {
+  flex: 0 0 50%;
+  order: -1;
+  line-height: 0;
+}
+
+.cards-image-cta .cards-image-cta-card-image picture,
+.cards-image-cta .cards-image-cta-card-image img {
+  display: block;
+  width: 100%;
+}
+
+.cards-image-cta .cards-image-cta-card-image img {
+  height: auto;
+  object-fit: cover;
+}
+
+.cards-image-cta .cards-image-cta-card-body {
+  box-sizing: border-box;
+  flex: 1 1 50%;
+  min-width: 0;
+  text-align: center;
+}
+
+.cards-image-cta .cards-image-cta-card-no-image .cards-image-cta-card-body {
+  padding: 25px 15px 15px;
+}
+
+/* title (source: h3.title-h3 > strong > h6) */
+main .cards-image-cta .cards-image-cta-card-body h3 {
+  margin: 0 20px 8px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--macro-blue-bright);
+}
+
+/* description (source: h6.subtitle-h6) */
+.cards-image-cta .cards-image-cta-card-body p:not(.cards-image-cta-card-cta) {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 15.4px;
+  color: var(--macro-gray-text);
+}
+
+/* CTA (source: a.mod--card--btn, inline-block: its 16px margin adds to the description's 8px) */
+.cards-image-cta .cards-image-cta-card-cta {
+  margin: 24px 0 0;
+  line-height: 0;
+}
+
+main .cards-image-cta a.button:any-link,
+main .cards-image-cta a.button:hover,
+main .cards-image-cta a.button:focus-visible {
+  display: inline-block;
+  border: 1px solid transparent;
+  border-radius: 150px;
+  padding: 8px 16px;
+  background-color: var(--macro-blue-bright);
+  box-shadow: rgb(0 0 0 / 50%) 1.6px 1.6px 3.2px 0;
+  color: var(--macro-white);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Navy look (dark-blue section)
+   -------------------------------------------------------------------------- */
+
+main .section.dark-blue .cards-image-cta ul {
+  padding: 0 15px 20px;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-image {
+  flex: none;
+  order: 0;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-image img {
+  height: auto;
+  border-radius: 0 0 10px 10px;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-body {
+  flex: none;
+  padding: 25px 15px 15px;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-body h3 {
+  min-height: 44px;
+  margin: 0 0 8px;
+  color: var(--macro-blue-bright);
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-body p:not(.cards-image-cta-card-cta) {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000;
+}
+
+main .section.dark-blue .cards-image-cta .cards-image-cta-card-cta {
+  position: absolute;
+  right: 10%;
+  bottom: 45px;
+  left: 10%;
+  margin: 0;
+}
+
+main .section.dark-blue .cards-image-cta a.button:any-link,
+main .section.dark-blue .cards-image-cta a.button:hover,
+main .section.dark-blue .cards-image-cta a.button:focus-visible {
+  display: block;
+  width: 100%;
+  border-radius: 25px;
+  padding: 4px 35px;
+  background-color: var(--macro-ink);
+  box-shadow: none;
+  font-family: 'Open Sans', var(--body-font-family);
+  font-size: 16px;
+  line-height: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   Desktop
+   -------------------------------------------------------------------------- */
+
+@media (width >= 900px) {
+  .cards-image-cta ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+
+    /* source cards sit in a 1030px row inset 15px; the EDS wrapper content box is 1080px */
+    padding: 0 40px 5px;
+  }
+
+  .cards-image-cta .cards-image-cta-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 25px;
+  }
+
+  .cards-image-cta .cards-image-cta-card-body {
+    flex: none;
+    height: 150px;
+  }
+
+  .cards-image-cta .cards-image-cta-card-image {
+    flex: none;
+    order: 0;
+  }
+
+  .cards-image-cta .cards-image-cta-card-image img {
+    height: 240px;
+    border-radius: 0 0 10px 10px;
+  }
+
+  .cards-image-cta .cards-image-cta-card-body p:not(.cards-image-cta-card-cta) {
+    font-size: 16px;
+    line-height: 17.6px;
+  }
+
+  .cards-image-cta .cards-image-cta-card-cta {
+    position: absolute;
+    right: 10.75px;
+    bottom: 40px;
+    left: 10.75px;
+    margin: 0;
+  }
+
+  main .cards-image-cta a.button:any-link,
+  main .cards-image-cta a.button:hover,
+  main .cards-image-cta a.button:focus-visible {
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  main .section.dark-blue .cards-image-cta ul {
+    padding: 0 40px 20px;
+  }
+
+  main .section.dark-blue .cards-image-cta .cards-image-cta-card {
+    padding-top: 0;
+  }
+
+  main .section.dark-blue .cards-image-cta .cards-image-cta-card-body {
+    height: 160px;
+  }
+
+  main .section.dark-blue .cards-image-cta .cards-image-cta-card-image img {
+    height: 240px;
+  }
+}
