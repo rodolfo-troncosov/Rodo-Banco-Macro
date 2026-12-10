@@ -1,3 +1,5 @@
+import normalizeFragment from '../../scripts/normalize-fragment.js';
+
 // media query match that indicates desktop width
 const isDesktop = window.matchMedia('(min-width: 900px)');
 
@@ -31,6 +33,8 @@ async function fetchNavFragment() {
   if (!resp.ok) return null;
   const template = document.createElement('template');
   template.innerHTML = await resp.text();
+  // imported fragments may lack the <p> wrappers Edge Delivery adds when publishing
+  normalizeFragment(template.content);
   // resolve relative image paths against the fragment location
   template.content.querySelectorAll('img[src]').forEach((img) => {
     img.setAttribute('src', new URL(img.getAttribute('src'), resp.url).href);
