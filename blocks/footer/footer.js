@@ -4,6 +4,8 @@
  * This file only adds structure, classes and behavior.
  */
 
+import normalizeFragment from '../../scripts/normalize-fragment.js';
+
 const FILE_LINK = /\.(pdf|docx?|xlsx?|zip)$|^\/\d{6,}$/i;
 
 /**
@@ -212,6 +214,8 @@ export default async function decorate(block) {
   const root = document.createElement('div');
   root.className = 'footer-sections';
   root.append(...parsed.body.children);
+  // imported fragments may lack the <p> wrappers Edge Delivery adds when publishing
+  normalizeFragment(root);
   resolveImagePaths(root, fragment.url);
   setLinkTargets(root);
   decorateIconLinks(root);
